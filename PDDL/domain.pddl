@@ -42,7 +42,8 @@
                             (or (and (H-NEIGHBOR ?p1 ?p2) (H-NEIGHBOR ?p2 ?p3))
                                 (and (V-NEIGHBOR ?p1 ?p2) (V-NEIGHBOR ?p2 ?p3)))
                             (not (= ?c1 ?c2)) (not (= ?c1 ?c3)) (not (= ?c2 ?c3)))
-        :effect (and (matched ?c1 ?c2 ?c3))
+        :effect (and (matched ?c1 ?c2 ?c3)
+                    (not (candy-at ?c1 ?p1)) (not (candy-at ?c2 ?p2)) (not (candy-at ?c3 ?p3)))
     )
     
     (:action swap
@@ -53,6 +54,5 @@
         :effect (and (not (candy-at ?c1 ?p1)) (not (candy-at ?c2 ?p2))
                         (candy-at ?c1 ?p2) (candy-at ?c2 ?p1)
                         (not (robot-at ?p1))(robot-at ?p2))
-    )
-    
+    )      
 )

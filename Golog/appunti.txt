@@ -1,0 +1,127 @@
+go to examples > elevator_simple 
+main does not need to be implemented from scratch --> just change a line
+
+//GOLOG example for the elevator_simple
+elevator_simple > main_01.pl
+15: we're using interpreter indigolog plain -> useful for syntax
+18: single line that you need to change in order to run you application --> elevator_01 same name assigned to
+    the domain and behaviour spec for the domain that we want to implemente
+create a new file in the same folder called "elevator_01.pl"
+
+36: execute main(<name of the controller>) -> one of the controller
+37: we execute many controllers
+
+
+//elevator_01.pl
+% elevator example in GOLOG (not a reactive agent)
+
+execute(A, SR) :- ask_execute(A, SR).
+exog_occurs(_) :- fail. %we're not allowing exegenous actions
+
+%max floor
+max_floor(10).
+%the floor is between 1 and 10
+fl(N) :- max_floor(M), between(1, M, N).
+
+% allowed actions
+prim_action(down).
+prim_action(up).
+prim_action(close).
+prim_action(open).
+prim_action(off(N)):- fl(N).                        %action to switch off a button for a certain floor
+
+% fluents
+prim_fluent(floor).
+prim_fluent(light(N)):- fl(N).                      %the elevator was called on a certain max_floor
+
+% action precondition axioms poss(action, condition)
+poss(up, neg(floor = M)) :- max_floor(M).           %we can go up whenever the floor is not the maximum one
+poss(down, neg(floor = 1)).
+poss(open, true).
+poss(close, true).
+poss(off(N), and(floor = N, light(N) = on)).
+
+% successor state axioms SSA 
+causes_val(up, floor, N, N is floor + 1).
+causes_val(down, floor, N, N is floor - 1).
+causes_val(off(N), light(N), off, true).
+
+% initial situation
+initially(floor, 3).                                                    % one per fluent
+initially(light(N), on) :- member(N, [2,6,8,9])                         % list of floors the elevator was called in
+initially(light(N), off) :- fl(N), \+ initially(light(N), on).          % \+ == not
+
+% complex procedures
+proc(below_floor(N), floor < N).
+proc(above_floor(N), floor > N).
+proc(pending_floor(N), light(N) = on).
+
+% complex actions
+proc(go_floor(N), while(neg(floor = N), if(below_floor(N), up, down))).
+proc(serve_floor(N), [go_floor(N), open, clorse, off(N)]).             %just a sequence of actions
+proc(serve_some_floor, pi(n, [?(pending_floor(n)), serve_floor(n)])).  %choose non deterministically a floor, if pending, serve it
+
+% controllers
+%   controller Basic
+proc(control(basic),
+    [
+        while(some(n, light(n) = on), serve_some_floor),
+        go_floor(1),
+        open
+    ]
+).
+
+%   controller smart : implements iterative deepening --> VEDI elevator_01.pl riga 69 in poi
+proc(control(smart), search(minimize_motion(0))).
+
+proc(minimize_motion(Max),
+    ndet(handle_requests(Max), pi(m [?(m is Max + 1), minimize_motion(m)]))
+).
+
+proc(handle_requests(Max),
+    ndet(
+        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    )
+).
+
+%----------------------------------------------------------------------------
+to execute
+apri terminale su visual studio nella cartella di /Desktop/indigolog
+metti i file negli examples
+"swipl config.pl examples/elevator_simple/main_01.pl"
+> prolog opens
+?- main.
+>> controllers available: [basic, dumb, smart]
+>> select controller: basic.
+>> you get a solution
+
+%#################################################################################################################%
+------------------------------ elevator_sim: more complec semantics -----------------------------------------------
+copy the main e correct only line 30 with the name of you application
+the execution is real terminale
+
+------------------------ elevator_sim/elevator.pl -----------------------------------------------------------------
+corresponds to the CONGOLOG example of the reactive elevator
+25 - 34 need to be always there
+da 37: actual implementation of the domain
+41: fun_fluent == functional fluent
+    we'll nee a causes_val 
+
+    rel_fluent needs causes_true and cuases_false
+
+64: senses specification --> used to understand which floor has the light on
+
+96: exogenous actions
+103-104: mapping needed + we are saying that the exogenous actions are always possible
+
+to execute it: apri terminale in Desktop/indigolog
+swipl config.pl examples/elevator_sim/main_01.pl
+> swi interpreter opens
+> main.
+> 3.
+> exogenous events are issued by the user in una finestra di dialogo : on(3)
+
+193. gexec: guarded execution 
+
+> end indi button to stop the execution
+"Program has executed to completion!!" <- appears when everything worked as planned

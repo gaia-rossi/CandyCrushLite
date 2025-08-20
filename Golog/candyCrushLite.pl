@@ -39,115 +39,159 @@ position(P).
 candy(C).
 flavor(F).
 
+% cells of the grid
+position(pos-0-0). position(pos-0-1). position(pos-0-2). position(pos-0-3). 
+position(pos-1-0). position(pos-1-1). position(pos-1-2). position(pos-1-3).
+position(pos-2-0). position(pos-2-1). position(pos-2-2). position(pos-2-3).
+position(pos-3-0). position(pos-3-1). position(pos-3-2). position(pos-3-3).
+
+% candies
+candy(c0). candy(c1). candy(c2). candy(c3). 
+candy(c4). candy(c5). candy(c6). candy(c7). 
+candy(c8). candy(c9). candy(c10). candy(c11).
+candy(c12). candy(c13). candy(c14). candy(c15).
+
+% flavors
+flavor(orange). flavor(strawberry). flavor(blueberry).
+flavor(watermelon). flavor(lemon).
+
 % static predicates
 h-neighbor(P1, P2):- position(P1), position(P2).
 v-neighbor(P1, P2):- position(P1), position(P2).
 has-flavor(C, F):- candy(C), flavor(F).
 
+% static predicates instantiation
+has-flavor(c0, watermelon). has-flavor(c1, strawberry). has-flavor(c2, strawberry). has-flavor(c3, blueberry).
+has-flavor(c4, lemon). has-flavor(c5, orange). has-flavor(c6, lemon). has-flavor(c7, watermelon).
+has-flavor(c8, blueberry). has-flavor(c9, blueberry). has-flavor(c10, strawberry). has-flavor(c11, watermelon).
+has-flavor(c12, watermelon). has-flavor(c13, strawberry). has-flavor(c14, lemon). has-flavor(c15, orange). 
+
+% horizontal neighbors
+h-neighbor(pos-0-0, pos-0-1). h-neighbor(pos-0-1, pos-0-2). h-neighbor(pos-0-2, pos-0-3).
+h-neighbor(pos-1-0, pos-1-1). h-neighbor(pos-1-1, pos-1-2). h-neighbor(pos-1-2, pos-1-3).
+h-neighbor(pos-2-0, pos-2-1). h-neighbor(pos-2-1, pos-2-2). h-neighbor(pos-2-2, pos-2-3).
+h-neighbor(pos-3-0, pos-3-1). h-neighbor(pos-3-1, pos-3-2). h-neighbor(pos-3-2, pos-3-3).
+% horizontal, symmetric
+h-neighbor(pos-0-1, pos-0-0). h-neighbor(pos-0-2, pos-0-1). h-neighbor(pos-0-3, pos-0-2).
+h-neighbor(pos-1-1, pos-1-0). h-neighbor(pos-1-2, pos-1-1). h-neighbor(pos-1-3, pos-1-2).
+h-neighbor(pos-2-1, pos-2-0). h-neighbor(pos-2-2, pos-2-1). h-neighbor(pos-2-3, pos-2-2).
+h-neighbor(pos-3-1, pos-3-0). h-neighbor(pos-3-2, pos-3-1). h-neighbor(pos-3-3, pos-3-2).
+% vertical neighbours
+v-neighbor(pos-0-0, pos-1-0). v-neighbor(pos-1-0, pos-2-0). v-neighbor(pos-2-0, pos-3-0).
+v-neighbor(pos-0-1, pos-1-1). v-neighbor(pos-1-1, pos-2-1). v-neighbor(pos-2-1, pos-3-1).
+v-neighbor(pos-0-2, pos-1-2). v-neighbor(pos-1-2, pos-2-2). v-neighbor(pos-2-2, pos-3-2).
+v-neighbor(pos-0-3, pos-1-3). v-neighbor(pos-1-3, pos-2-3). v-neighbor(pos-2-3, pos-3-3).
+% vertical, symmetric
+v-neighbor(pos-1-0, pos-0-0). v-neighbor(pos-2-0, pos-1-0). v-neighbor(pos-3-0, pos-2-0).
+v-neighbor(pos-1-1, pos-0-1). v-neighbor(pos-2-1, pos-1-1). v-neighbor(pos-3-1, pos-2-1).
+v-neighbor(pos-1-2, pos-0-2). v-neighbor(pos-2-2, pos-1-2). v-neighbor(pos-3-2, pos-2-2).
+v-neighbor(pos-0-3, pos-1-3). v-neighbor(pos-2-3, pos-1-3). v-neighbor(pos-3-3, pos-2-3).
+
 /*  FLUENTS and CAUSAL LAWS */ 
 % dynamic predicates
 %   functional fluents
+/*  EXAMPLE
+  fun_fluent(floor).              % the floor the elevator is on
+  causes_val(up,   floor, N, N is floor+1).
+  causes_val(down, floor, N, N is floor-1).
+*/
+fun_fluent(robot-position). % ensures robot is always in one position at the time
+causes_val(move(From, To), robot-position, To, true).
+causes_val(swap(C1, C2, P1, P2), robot-position, P2, true).
+
+fun_fluent(candy-position(C)):- candy(C). % ensure candy is always in at most one position at the time
+causes_val(swap(C1, C2, P1, P2), candy-position(C1), P2, true).
+causes_val(swap(C1, C2, P1, P2), candy-position(C2), P1, true).
+causes_val(detect_match(C1, C2, C3, F, P1, P2, P3), candy-position(C1), none, true).
+causes_val(detect_match(C1, C2, C3, F, P1, P2, P3), candy-position(C2), none, true).
+causes_val(detect_match(C1, C2, C3, F, P1, P2, P3), candy-position(C3), none, true).
 
 %   relational fluents 
-rel_fluent(robot-at(P)):- position(P). %the robot is in position P
-causes_true(move(From, To), robot-at(To), true).
-causes_true(swap(C1, C2, P1, P2), robot-at(P2), true).
-causes_false(move(From, To), robot-at(From), true).
-causes_false(swap(C1, C2, P1, P2), robot-at(P1), true).
-
-rel_fluent(candy-at(C, P)):- candy(C), position(P).
-causes_true(swap(C1, C2, P1, P2), candy-at(C1, P2), true).
-causes_true(swap(C1, C2, P1, P2), candy-at(C2, P1), true).
-causes_false(swap(C1, C2, P1, P2), candy-at(C1, P1), true).
-causes_false(swap(C1, C2, P1, P2), candy-at(C2, P2), true).
-causes_false(detect_match(C1, C2, C3, F, P1, P2, P3), candy-at(C1, P1), true).
-causes_false(detect_match(C1, C2, C3, F, P1, P2, P3), candy-at(C2, P2), true).
-causes_false(detect_match(C1, C2, C3, F, P1, P2, P3), candy-at(C3, P3), true).
-
 rel_fluent(matched(C1, C2, C3)):- candy(C1), candy(C2), candy(C3).
 causes_true(detect_match(C1, C2, C3, F, P1, P2, P3), matched(C1, C2, C3), true).
 
   /*  ACTIONS and PRECONDITIONS*/
 %actions
 prim_action(move(From, To)) :- position(From), position(To).
-poss(move(From, To), and(robot-at(From), or(v-neighbor(From, To), h-neighbor(From, To)))).
+poss(move(From, To), and(robot-position = From, or(v-neighbor(From, To), h-neighbor(From, To)))).
 
 % OR in indigolog?????????????????????????????????????????
 prim_action(detect_match(C1, C2, C3, F, P1, P2, P3)) :- candy(C1), candy(C2), candy(C3), flavor(F), position(P1), position(P2), position(P3).
 poss(detect_match(C1, C2, C3, F, P1, P2, P3), and(has-flavor(C1, F), has-flavor(C2, F), has-flavor(C3, F),
-                                                    candy-at(C1, P1), candy-at(C2, P2), candy-at(C3, P3),
-                                                    or(and(h-neighbor(P1, P2), h-neighbor(P2, P3)),
+                                                    candy-position(C1) = P1, candy-position(C2) = P2, candy-position(C3) = P3,
+                                                    or(and(v-neighbor(P1, P2), v-neighbor(P2, P3)),
                                                       and(h-neighbor(P1, P2), h-neighbor(P2, P3))),
                                                     neg(C1 = C2), neg(C1 = C3), neg(C2 = C3))).
 
 prim_action(swap(C1, C2, P1, P2)) :- candy(C1), candy(C2), position(P1), position(P2).
-poss(swap(C1, C2, P1, P2), and(candy-at(C1, P1), candy-at(C2, P2),
+poss(swap(C1, C2, P1, P2), and(candy-position(C1) = P1, candy-position(C2) = P2,
                                 or(v-neighbor(P1, P2), h-neighbor(P1, P2)),
-                                robot-at(P1))).
+                                robot-position = P1)).
 
 
   /* EXOGENOUS ACTIONS */
-exog_action(heat).            % increase temperature
+/*exog_action(heat).            % increase temperature
 exog_action(cold).            % decrease temperature
 exog_action(smoke).           % smoke enters elevator
 exog_action(reset).           % smoke detector alarm is reset
-exog_action(on(N)) :- fl(N).  % turn on call button on floor n
+exog_action(on(N)) :- fl(N).  % turn on call button on floor n*/
 
 prim_action(Act) :- exog_action(Act).
 poss(Act, true) :- exog_action(Act).
 
   /* ABBREVIATIONS */
-proc(too_hot, temp > 22).
+/*proc(too_hot, temp > 22).
 proc(too_cold, temp < 16).
 proc(above_floor(N), floor > N).
 proc(below_floor(N), floor < N).
 proc(pending_floor(N), light(N)).
-proc(some_pending, some(n, light(n))).
+proc(some_pending, some(n, light(n))).*/
+
+
 
 
   /* INITIAL STATE */
-initially(floor, 2).
-initially(light(N), true) :- fl(N), member(N, [1, 3, 7, 8]).
-initially(light(N), false) :- fl(N), \+ initially(light(N), true).
-initially(temp, 2).
-initially(fan, false).
-initially(alarm, false).
-initially(new_request, false).
-
+initially(robot-position, pos-0-0).
+initially(candy-position(c0), pos-0-0). initially(candy-position(c1), pos-0-1). initially(candy-position(c2), pos-0-2). initially(candy-position(c3), pos-0-3).
+initially(candy-position(c4), pos-1-0). initially(candy-position(c5), pos-1-1). initially(candy-position(c6), pos-1-2). initially(candy-position(c7), pos-1-3).
+initially(candy-position(c8), pos-2-0). initially(candy-position(c9), pos-2-1). initially(candy-position(c10), pos-2-2). initially(candy-position(c11), pos-2-3).
+initially(candy-position(c12), pos-3-0). initially(candy-position(c13), pos-3-1). initially(candy-position(c14), pos-3-2). initially(candy-position(c15), pos-3-3).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %  Definitions of complex actions
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-proc(go_floor(N),
-  [if(door_open, close, []),
-    while(neg(floor = N), if(below_floor(N), up, down))]).
-proc(serve_floor(N), [go_floor(N), open, close, off(N)]).
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% definizione logica dei vicini
+neighbor(P1, P2) :- h-neighbor(P1, P2).
+neighbor(P1, P2) :- v-neighbor(P1, P2).
 
-% pick a floor that is pending to be served and serve it
-proc(serve_some_floor, pi(n, [?(pending_floor(n)), serve_floor(n)])).
+% mossa verso un vicino qualsiasi
+proc(move_to_some_neighbor,
+  some(NP, [
+    ?(robot-position = From),
+    ?(neighbor(From, NP)),
+    move(From, NP)
+  ])
+).
+
+% vai a una posizione P
+proc(go_to_position(P),
+  while(neg(robot-position = P),
+    move_to_some_neighbor
+  )
+).
 
 
-% DUMB: just kep serving some pending floor and then go down
-%     NO REACTION TO EXOGENOUS ACTIONS OR SENSING
-proc(control(dumb),
-   [ while(some_pending, serve_some_floor ),
-     go_floor(1), % go to floor 1 to park
-     open ] ).
 
-% SMART: build a shorter plan and then execute it all
-%     NO REACTION TO EXOGENOUS ACTIONS OR SENSING
-proc(control(smart), search(minimize_motion(0)) ).  /* eventually succeeds */
 
-proc(minimize_motion(Max),  /* iterative deepening search */
-    ndet( handle_reqs(Max), pi(m, [?(m is Max + 1), minimize_motion(m)]))).
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  legality task
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-proc(handle_reqs(Max),      /* handle all elevator reqs in Max steps */
-    ndet(  [?(and(neg(some_pending), Max >= floor - 1)), go_floor(1), open],
-            pi(n, pi(m, [ ?(and(light(n), m is Max - abs(floor-n))),
-                          ?(m > 0),
-                          serve_floor(n),
-                          handle_reqs(m) ] )))).
+proc(control(test_projection),
+  [go_to_position(pos-2-2)]
+).
 
 /* REACTIVE CONTROLLER:
 
@@ -166,41 +210,7 @@ It is extended to:
   - wait at ground floor for more requests
 
 */
-proc(control(congolog), [prioritized_interrupts(
-        [interrupt(and(too_hot, neg(fan)), toggle),
-         interrupt(and(too_cold, fan), toggle),
-         interrupt(alarm, ring),
-         interrupt(n, pending_floor(n), serve_floor(n)),
-         interrupt(above_floor(1), down),
-         interrupt(neg(door_open), open),
-         interrupt(true, ?(wait_exog_action))])]).
 
-
-%  REACTIVE + PLANNING CONTROLLERS
-proc(control(indigolog), [prioritized_interrupts(
-        [interrupt(and(too_hot, neg(fan)), toggle),
-         interrupt(and(too_cold, fan), toggle),
-         interrupt(alarm, ring),
-         interrupt(some_pending,
-            [ unset(new_request),
-              gexec(neg(new_request), search(minimize_motion(0), "Searching for plan"))
-              ]),
-         interrupt(above_floor(1), down),
-         interrupt(neg(door_open), open),
-         interrupt(true, ?(wait_exog_action))])]).
-
-
-proc(control(indigolog_ends), [prioritized_interrupts(
-          [interrupt(and(too_hot, neg(fan)), toggle),
-           interrupt(and(too_cold, fan), toggle),
-           interrupt(alarm, ring),
-           interrupt(some_pending,
-              [ unset(new_request),
-                gexec(neg(new_request), search(minimize_motion(0), "Searching for plan"))
-                ]),
-           interrupt(above_floor(1), down),
-           interrupt(neg(door_open), open)])
-           ]).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

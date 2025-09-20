@@ -115,7 +115,7 @@ main(C) :-
 
 :- set_option(log_level, 5).
 :- set_option(log_level, em(1)).
-:- set_option(wait_step, 1).
+% :- set_option(wait_step, 1).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Legality task

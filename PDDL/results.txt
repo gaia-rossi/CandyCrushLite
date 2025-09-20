@@ -1,0 +1,798 @@
+====================================
+Problem: problem1.pddl
+Heuristic: hmax
+Search: astar(h)
+------------------------------------
+Generated 63 rules.
+[t=0.051534s, 13540 KB] Plan length: 3 step(s).
+[t=0.051534s, 13540 KB] Plan cost: 3
+[t=0.051534s, 13540 KB] Expanded 4 state(s).
+[t=0.051534s, 13540 KB] Evaluated 19 state(s).
+[t=0.051534s, 13540 KB] Generated 20 state(s).
+[t=0.051534s, 13540 KB] Expanded until last jump: 0 state(s).
+[t=0.051534s, 13540 KB] Evaluated until last jump: 1 state(s).
+[t=0.051534s, 13540 KB] Generated until last jump: 0 state(s).
+[t=0.051534s, 13540 KB] Search time: 0.001352s
+Peak memory: 13540 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: hmax
+Search: lazy_greedy([h])
+------------------------------------
+Generated 63 rules.
+[t=0.073243s, 13544 KB] Plan length: 3 step(s).
+[t=0.073243s, 13544 KB] Plan cost: 3
+[t=0.073243s, 13544 KB] Expanded 8 state(s).
+[t=0.073243s, 13544 KB] Evaluated 9 state(s).
+[t=0.073243s, 13544 KB] Generated 48 state(s).
+[t=0.073243s, 13544 KB] Search time: 0.000840s
+Peak memory: 13544 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: hmax
+Search: eager_greedy([h])
+------------------------------------
+Generated 63 rules.
+[t=0.050479s, 13544 KB] Plan length: 3 step(s).
+[t=0.050479s, 13544 KB] Plan cost: 3
+[t=0.050479s, 13544 KB] Expanded 4 state(s).
+[t=0.050479s, 13544 KB] Evaluated 19 state(s).
+[t=0.050479s, 13544 KB] Generated 20 state(s).
+[t=0.050479s, 13544 KB] Search time: 0.001323s
+Peak memory: 13544 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: add
+Search: astar(h)
+------------------------------------
+Generated 63 rules.
+[t=0.052453s, 13540 KB] Plan length: 3 step(s).
+[t=0.052453s, 13540 KB] Plan cost: 3
+[t=0.052453s, 13540 KB] Expanded 4 state(s).
+[t=0.052453s, 13540 KB] Evaluated 19 state(s).
+[t=0.052453s, 13540 KB] Generated 20 state(s).
+[t=0.052453s, 13540 KB] Expanded until last jump: 0 state(s).
+[t=0.052453s, 13540 KB] Evaluated until last jump: 1 state(s).
+[t=0.052453s, 13540 KB] Generated until last jump: 0 state(s).
+[t=0.052453s, 13540 KB] Search time: 0.001274s
+Peak memory: 13540 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: add
+Search: lazy_greedy([h])
+------------------------------------
+Generated 63 rules.
+[t=0.046727s, 13544 KB] Plan length: 3 step(s).
+[t=0.046727s, 13544 KB] Plan cost: 3
+[t=0.046727s, 13544 KB] Expanded 8 state(s).
+[t=0.046727s, 13544 KB] Evaluated 9 state(s).
+[t=0.046727s, 13544 KB] Generated 48 state(s).
+[t=0.046727s, 13544 KB] Search time: 0.000977s
+Peak memory: 13544 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: add
+Search: eager_greedy([h])
+------------------------------------
+Generated 63 rules.
+[t=0.055861s, 13544 KB] Plan length: 3 step(s).
+[t=0.055861s, 13544 KB] Plan cost: 3
+[t=0.055861s, 13544 KB] Expanded 4 state(s).
+[t=0.055861s, 13544 KB] Evaluated 19 state(s).
+[t=0.055861s, 13544 KB] Generated 20 state(s).
+[t=0.055861s, 13544 KB] Search time: 0.001200s
+Peak memory: 13544 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: ff
+Search: astar(h)
+------------------------------------
+Generated 63 rules.
+[t=0.048923s, 13516 KB] Plan length: 3 step(s).
+[t=0.048923s, 13516 KB] Plan cost: 3
+[t=0.048923s, 13516 KB] Expanded 4 state(s).
+[t=0.048923s, 13516 KB] Evaluated 19 state(s).
+[t=0.048923s, 13516 KB] Generated 20 state(s).
+[t=0.048923s, 13516 KB] Expanded until last jump: 0 state(s).
+[t=0.048923s, 13516 KB] Evaluated until last jump: 1 state(s).
+[t=0.048923s, 13516 KB] Generated until last jump: 0 state(s).
+[t=0.048923s, 13516 KB] Search time: 0.001261s
+Peak memory: 13516 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: ff
+Search: lazy_greedy([h])
+------------------------------------
+Generated 63 rules.
+[t=0.050236s, 13520 KB] Plan length: 3 step(s).
+[t=0.050236s, 13520 KB] Plan cost: 3
+[t=0.050236s, 13520 KB] Expanded 8 state(s).
+[t=0.050236s, 13520 KB] Evaluated 9 state(s).
+[t=0.050236s, 13520 KB] Generated 48 state(s).
+[t=0.050236s, 13520 KB] Search time: 0.001021s
+Peak memory: 13520 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem1.pddl
+Heuristic: ff
+Search: eager_greedy([h])
+------------------------------------
+Generated 63 rules.
+[t=0.052146s, 13520 KB] Plan length: 3 step(s).
+[t=0.052146s, 13520 KB] Plan cost: 3
+[t=0.052146s, 13520 KB] Expanded 4 state(s).
+[t=0.052146s, 13520 KB] Evaluated 19 state(s).
+[t=0.052146s, 13520 KB] Generated 20 state(s).
+[t=0.052146s, 13520 KB] Search time: 0.001777s
+Peak memory: 13520 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c3 c4 pos-1-0 pos-1-1)
+(detect_match c1 c3 c7 blueberry pos-0-1 pos-1-1 pos-2-1)
+; cost = 3 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: hmax
+Search: astar(h)
+------------------------------------
+Generated 67 rules.
+[t=0.548174s, 22784 KB] Plan length: 8 step(s).
+[t=0.548174s, 22784 KB] Plan cost: 8
+[t=0.548174s, 22784 KB] Expanded 212 state(s).
+[t=0.548174s, 22784 KB] Evaluated 1114 state(s).
+[t=0.548174s, 22784 KB] Generated 1524 state(s).
+[t=0.548174s, 22784 KB] Expanded until last jump: 210 state(s).
+[t=0.548174s, 22784 KB] Evaluated until last jump: 1108 state(s).
+[t=0.548174s, 22784 KB] Generated until last jump: 1518 state(s).
+[t=0.548174s, 22784 KB] Search time: 0.269797s
+Peak memory: 22784 KB
+Plan content:
+(move pos-0-0 pos-0-1)
+(swap c1 c5 pos-0-1 pos-1-1)
+(move pos-1-1 pos-1-0)
+(swap c4 c8 pos-1-0 pos-2-0)
+(swap c4 c9 pos-2-0 pos-2-1)
+(swap c4 c10 pos-2-1 pos-2-2)
+(detect_match c14 c4 c6 lemon pos-3-2 pos-2-2 pos-1-2)
+(detect_match c1 c10 c13 strawberry pos-1-1 pos-2-1 pos-3-1)
+; cost = 8 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: hmax
+Search: lazy_greedy([h])
+------------------------------------
+Generated 67 rules.
+[t=0.235018s, 22788 KB] Plan length: 14 step(s).
+[t=0.235018s, 22788 KB] Plan cost: 14
+[t=0.235018s, 22788 KB] Expanded 241 state(s).
+[t=0.235018s, 22788 KB] Evaluated 242 state(s).
+[t=0.235018s, 22788 KB] Generated 1580 state(s).
+[t=0.235018s, 22788 KB] Search time: 0.042935s
+Peak memory: 22788 KB
+Plan content:
+(swap c0 c1 pos-0-0 pos-0-1)
+(swap c0 c5 pos-0-1 pos-1-1)
+(swap c0 c6 pos-1-1 pos-1-2)
+(swap c0 c10 pos-1-2 pos-2-2)
+(swap c0 c14 pos-2-2 pos-3-2)
+(swap c0 c13 pos-3-2 pos-3-1)
+(swap c0 c9 pos-3-1 pos-2-1)
+(move pos-2-1 pos-2-2)
+(swap c14 c10 pos-2-2 pos-1-2)
+(move pos-1-2 pos-2-2)
+(swap c10 c11 pos-2-2 pos-2-3)
+(swap c10 c7 pos-2-3 pos-1-3)
+(detect_match c14 c6 c4 lemon pos-1-2 pos-1-1 pos-1-0)
+(detect_match c0 c11 c7 watermelon pos-2-1 pos-2-2 pos-2-3)
+; cost = 14 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: hmax
+Search: eager_greedy([h])
+------------------------------------
+Generated 67 rules.
+[t=0.258267s, 22788 KB] Plan length: 9 step(s).
+[t=0.258267s, 22788 KB] Plan cost: 9
+[t=0.258267s, 22788 KB] Expanded 26 state(s).
+[t=0.258267s, 22788 KB] Evaluated 147 state(s).
+[t=0.258267s, 22788 KB] Generated 192 state(s).
+[t=0.258267s, 22788 KB] Search time: 0.033196s
+Peak memory: 22788 KB
+Plan content:
+(move pos-0-0 pos-1-0)
+(swap c4 c5 pos-1-0 pos-1-1)
+(swap c4 c9 pos-1-1 pos-2-1)
+(swap c4 c10 pos-2-1 pos-2-2)
+(move pos-2-2 pos-2-1)
+(move pos-2-1 pos-1-1)
+(swap c9 c1 pos-1-1 pos-0-1)
+(detect_match c14 c4 c6 lemon pos-3-2 pos-2-2 pos-1-2)
+(detect_match c1 c10 c13 strawberry pos-1-1 pos-2-1 pos-3-1)
+; cost = 9 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: add
+Search: astar(h)
+------------------------------------
+Generated 67 rules.
+[t=0.342100s, 22784 KB] Plan length: 8 step(s).
+[t=0.342100s, 22784 KB] Plan cost: 8
+[t=0.342100s, 22784 KB] Expanded 11 state(s).
+[t=0.342100s, 22784 KB] Evaluated 60 state(s).
+[t=0.342100s, 22784 KB] Generated 69 state(s).
+[t=0.342100s, 22784 KB] Expanded until last jump: 0 state(s).
+[t=0.342100s, 22784 KB] Evaluated until last jump: 1 state(s).
+[t=0.342100s, 22784 KB] Generated until last jump: 0 state(s).
+[t=0.342100s, 22784 KB] Search time: 0.017810s
+Peak memory: 22784 KB
+Plan content:
+(swap c0 c1 pos-0-0 pos-0-1)
+(swap c0 c2 pos-0-1 pos-0-2)
+(swap c0 c3 pos-0-2 pos-0-3)
+(move pos-0-3 pos-0-2)
+(swap c3 c6 pos-0-2 pos-1-2)
+(swap c3 c10 pos-1-2 pos-2-2)
+(detect_match c3 c9 c8 blueberry pos-2-2 pos-2-1 pos-2-0)
+(detect_match c0 c7 c11 watermelon pos-0-3 pos-1-3 pos-2-3)
+; cost = 8 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: add
+Search: lazy_greedy([h])
+------------------------------------
+Generated 67 rules.
+[t=0.273180s, 22788 KB] Plan length: 8 step(s).
+[t=0.273180s, 22788 KB] Plan cost: 8
+[t=0.273180s, 22788 KB] Expanded 29 state(s).
+[t=0.273180s, 22788 KB] Evaluated 30 state(s).
+[t=0.273180s, 22788 KB] Generated 184 state(s).
+[t=0.273180s, 22788 KB] Search time: 0.016115s
+Peak memory: 22788 KB
+Plan content:
+(swap c0 c1 pos-0-0 pos-0-1)
+(swap c0 c2 pos-0-1 pos-0-2)
+(swap c0 c3 pos-0-2 pos-0-3)
+(detect_match c0 c7 c11 watermelon pos-0-3 pos-1-3 pos-2-3)
+(move pos-0-3 pos-0-2)
+(swap c3 c6 pos-0-2 pos-1-2)
+(swap c3 c10 pos-1-2 pos-2-2)
+(detect_match c3 c9 c8 blueberry pos-2-2 pos-2-1 pos-2-0)
+; cost = 8 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: add
+Search: eager_greedy([h])
+------------------------------------
+Generated 67 rules.
+[t=0.238007s, 22788 KB] Plan length: 8 step(s).
+[t=0.238007s, 22788 KB] Plan cost: 8
+[t=0.238007s, 22788 KB] Expanded 11 state(s).
+[t=0.238007s, 22788 KB] Evaluated 60 state(s).
+[t=0.238007s, 22788 KB] Generated 69 state(s).
+[t=0.238007s, 22788 KB] Search time: 0.017089s
+Peak memory: 22788 KB
+Plan content:
+(swap c0 c1 pos-0-0 pos-0-1)
+(swap c0 c2 pos-0-1 pos-0-2)
+(swap c0 c3 pos-0-2 pos-0-3)
+(move pos-0-3 pos-0-2)
+(swap c3 c6 pos-0-2 pos-1-2)
+(swap c3 c10 pos-1-2 pos-2-2)
+(detect_match c3 c9 c8 blueberry pos-2-2 pos-2-1 pos-2-0)
+(detect_match c0 c7 c11 watermelon pos-0-3 pos-1-3 pos-2-3)
+; cost = 8 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: ff
+Search: astar(h)
+------------------------------------
+Generated 67 rules.
+[t=0.430013s, 22784 KB] Plan length: 8 step(s).
+[t=0.430013s, 22784 KB] Plan cost: 8
+[t=0.430013s, 22784 KB] Expanded 52 state(s).
+[t=0.430013s, 22784 KB] Evaluated 327 state(s).
+[t=0.430013s, 22784 KB] Generated 404 state(s).
+[t=0.430013s, 22784 KB] Expanded until last jump: 6 state(s).
+[t=0.430013s, 22784 KB] Evaluated until last jump: 43 state(s).
+[t=0.430013s, 22784 KB] Generated until last jump: 48 state(s).
+[t=0.430013s, 22784 KB] Search time: 0.142938s
+Peak memory: 22784 KB
+Plan content:
+(swap c0 c1 pos-0-0 pos-0-1)
+(swap c0 c2 pos-0-1 pos-0-2)
+(swap c0 c3 pos-0-2 pos-0-3)
+(move pos-0-3 pos-0-2)
+(swap c3 c6 pos-0-2 pos-1-2)
+(swap c3 c10 pos-1-2 pos-2-2)
+(detect_match c3 c9 c8 blueberry pos-2-2 pos-2-1 pos-2-0)
+(detect_match c0 c7 c11 watermelon pos-0-3 pos-1-3 pos-2-3)
+; cost = 8 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: ff
+Search: lazy_greedy([h])
+------------------------------------
+Generated 67 rules.
+[t=0.261756s, 22788 KB] Plan length: 12 step(s).
+[t=0.261756s, 22788 KB] Plan cost: 12
+[t=0.261756s, 22788 KB] Expanded 128 state(s).
+[t=0.261756s, 22788 KB] Evaluated 129 state(s).
+[t=0.261756s, 22788 KB] Generated 880 state(s).
+[t=0.261756s, 22788 KB] Search time: 0.037334s
+Peak memory: 22788 KB
+Plan content:
+(move pos-0-0 pos-0-1)
+(swap c1 c5 pos-0-1 pos-1-1)
+(swap c1 c6 pos-1-1 pos-1-2)
+(swap c1 c10 pos-1-2 pos-2-2)
+(swap c1 c14 pos-2-2 pos-3-2)
+(move pos-3-2 pos-2-2)
+(swap c14 c10 pos-2-2 pos-1-2)
+(move pos-1-2 pos-2-2)
+(swap c10 c11 pos-2-2 pos-2-3)
+(swap c10 c15 pos-2-3 pos-3-3)
+(detect_match c14 c6 c4 lemon pos-1-2 pos-1-1 pos-1-0)
+(detect_match c10 c1 c13 strawberry pos-3-3 pos-3-2 pos-3-1)
+; cost = 12 (unit cost)
+
+====================================
+Problem: problem2.pddl
+Heuristic: ff
+Search: eager_greedy([h])
+------------------------------------
+Generated 67 rules.
+[t=0.280811s, 22788 KB] Plan length: 12 step(s).
+[t=0.280811s, 22788 KB] Plan cost: 12
+[t=0.280811s, 22788 KB] Expanded 24 state(s).
+[t=0.280811s, 22788 KB] Evaluated 158 state(s).
+[t=0.280811s, 22788 KB] Generated 192 state(s).
+[t=0.280811s, 22788 KB] Search time: 0.055047s
+Peak memory: 22788 KB
+Plan content:
+(move pos-0-0 pos-0-1)
+(swap c1 c5 pos-0-1 pos-1-1)
+(swap c1 c6 pos-1-1 pos-1-2)
+(swap c1 c10 pos-1-2 pos-2-2)
+(swap c1 c14 pos-2-2 pos-3-2)
+(move pos-3-2 pos-2-2)
+(swap c14 c10 pos-2-2 pos-1-2)
+(move pos-1-2 pos-2-2)
+(swap c10 c11 pos-2-2 pos-2-3)
+(swap c10 c15 pos-2-3 pos-3-3)
+(detect_match c14 c6 c4 lemon pos-1-2 pos-1-1 pos-1-0)
+(detect_match c10 c1 c13 strawberry pos-3-3 pos-3-2 pos-3-1)
+; cost = 12 (unit cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: hmax
+Search: astar(h)
+------------------------------------
+Generated 61 rules.
+[t=20.471075s, 38496 KB] Plan length: 17 step(s).
+[t=20.471075s, 38496 KB] Plan cost: 10
+[t=20.471075s, 38496 KB] Expanded 8561 state(s).
+[t=20.471075s, 38496 KB] Evaluated 43022 state(s).
+[t=20.471075s, 38496 KB] Generated 69068 state(s).
+[t=20.471075s, 38496 KB] Expanded until last jump: 8127 state(s).
+[t=20.471075s, 38496 KB] Evaluated until last jump: 40772 state(s).
+[t=20.471075s, 38496 KB] Generated until last jump: 64619 state(s).
+[t=20.471075s, 38496 KB] Search time: 19.887393s
+Peak memory: 38496 KB
+Plan content:
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c10 pos-2-1 pos-2-2)
+(swap c8 c11 pos-2-2 pos-2-3)
+(move pos-2-3 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(move pos-1-4 pos-1-3)
+(move pos-1-3 pos-1-2)
+(swap c5 c1 pos-1-2 pos-0-2)
+(detect_match c4 c1 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c0 c5 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(detect_match c20 c16 c8 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c17 c12 c6 blueberry pos-3-4 pos-2-4 pos-1-4)
+; cost = 10 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: hmax
+Search: lazy_greedy([h])
+------------------------------------
+Generated 61 rules.
+[t=48.202171s, 46280 KB] Plan length: 24 step(s).
+[t=48.202171s, 46280 KB] Plan cost: 17
+[t=48.202171s, 46280 KB] Expanded 105990 state(s).
+[t=48.202171s, 46280 KB] Evaluated 106127 state(s).
+[t=48.202171s, 46280 KB] Generated 861081 state(s).
+[t=48.202171s, 46280 KB] Search time: 47.591230s
+Peak memory: 46280 KB
+Plan content:
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c10 pos-2-1 pos-2-2)
+(swap c8 c5 pos-2-2 pos-1-2)
+(swap c8 c1 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(swap c1 c6 pos-1-2 pos-1-3)
+(swap c1 c11 pos-1-3 pos-2-3)
+(move pos-2-3 pos-1-3)
+(swap c11 c6 pos-1-3 pos-1-2)
+(move pos-1-2 pos-1-3)
+(swap c6 c1 pos-1-3 pos-2-3)
+(swap c6 c5 pos-2-3 pos-2-2)
+(swap c6 c11 pos-2-2 pos-1-2)
+(swap c6 c1 pos-1-2 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(detect_match c4 c1 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c17 c12 c6 blueberry pos-3-4 pos-2-4 pos-1-4)
+; cost = 17 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: hmax
+Search: eager_greedy([h])
+------------------------------------
+Generated 61 rules.
+[t=49.029890s, 43460 KB] Plan length: 24 step(s).
+[t=49.029890s, 43460 KB] Plan cost: 17
+[t=49.029890s, 43460 KB] Expanded 24920 state(s).
+[t=49.029890s, 43460 KB] Evaluated 114460 state(s).
+[t=49.029890s, 43460 KB] Generated 249652 state(s).
+[t=49.029890s, 43460 KB] Search time: 47.947067s
+Peak memory: 43460 KB
+Plan content:
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c10 pos-2-1 pos-2-2)
+(swap c8 c5 pos-2-2 pos-1-2)
+(swap c8 c1 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(swap c1 c6 pos-1-2 pos-1-3)
+(swap c1 c11 pos-1-3 pos-2-3)
+(move pos-2-3 pos-1-3)
+(swap c11 c6 pos-1-3 pos-1-2)
+(move pos-1-2 pos-1-3)
+(swap c6 c1 pos-1-3 pos-2-3)
+(swap c6 c5 pos-2-3 pos-2-2)
+(swap c6 c11 pos-2-2 pos-1-2)
+(swap c6 c1 pos-1-2 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(detect_match c4 c1 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c17 c12 c6 blueberry pos-3-4 pos-2-4 pos-1-4)
+; cost = 17 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: add
+Search: astar(h)
+------------------------------------
+Generated 61 rules.
+[t=15.886612s, 38496 KB] Plan length: 30 step(s).
+[t=15.886612s, 38496 KB] Plan cost: 23
+[t=15.886612s, 38496 KB] Expanded 3833 state(s).
+[t=15.886612s, 38496 KB] Evaluated 19507 state(s).
+[t=15.886612s, 38496 KB] Generated 46772 state(s).
+[t=15.886612s, 38496 KB] Expanded until last jump: 478 state(s).
+[t=15.886612s, 38496 KB] Evaluated until last jump: 2300 state(s).
+[t=15.886612s, 38496 KB] Generated until last jump: 5097 state(s).
+[t=15.886612s, 38496 KB] Search time: 15.272619s
+Peak memory: 38496 KB
+Plan content:
+(swap c10 c5 pos-2-2 pos-1-2)
+(swap c10 c4 pos-1-2 pos-1-1)
+(move pos-1-1 pos-1-2)
+(move pos-1-2 pos-2-2)
+(swap c5 c11 pos-2-2 pos-2-3)
+(swap c5 c6 pos-2-3 pos-1-3)
+(swap c5 c4 pos-1-3 pos-1-2)
+(move pos-1-2 pos-1-1)
+(swap c10 c5 pos-1-1 pos-1-2)
+(swap c10 c11 pos-1-2 pos-2-2)
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c10 pos-2-1 pos-2-2)
+(swap c8 c11 pos-2-2 pos-1-2)
+(swap c8 c1 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(move pos-1-2 pos-1-1)
+(swap c5 c1 pos-1-1 pos-1-2)
+(swap c5 c4 pos-1-2 pos-1-3)
+(swap c5 c6 pos-1-3 pos-2-3)
+(move pos-2-3 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(detect_match c1 c4 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c17 c12 c6 blueberry pos-3-4 pos-2-4 pos-1-4)
+; cost = 23 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: add
+Search: lazy_greedy([h])
+------------------------------------
+Generated 61 rules.
+[t=8.481479s, 38496 KB] Plan length: 36 step(s).
+[t=8.481479s, 38496 KB] Plan cost: 29
+[t=8.481479s, 38496 KB] Expanded 12865 state(s).
+[t=8.481479s, 38496 KB] Evaluated 12960 state(s).
+[t=8.481479s, 38496 KB] Generated 160179 state(s).
+[t=8.481479s, 38496 KB] Search time: 7.785881s
+Peak memory: 38496 KB
+Plan content:
+(move pos-2-2 pos-1-2)
+(swap c5 c10 pos-1-2 pos-2-2)
+(swap c5 c11 pos-2-2 pos-2-3)
+(move pos-2-3 pos-1-3)
+(swap c6 c10 pos-1-3 pos-1-2)
+(swap c6 c4 pos-1-2 pos-1-1)
+(move pos-1-1 pos-1-2)
+(swap c4 c10 pos-1-2 pos-1-3)
+(move pos-1-3 pos-1-2)
+(swap c10 c6 pos-1-2 pos-1-1)
+(swap c10 c9 pos-1-1 pos-2-1)
+(move pos-2-1 pos-1-1)
+(move pos-1-1 pos-1-2)
+(swap c6 c1 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(move pos-1-2 pos-2-2)
+(move pos-2-2 pos-2-1)
+(swap c10 c9 pos-2-1 pos-1-1)
+(move pos-1-1 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(swap c9 c3 pos-2-0 pos-1-0)
+(move pos-1-0 pos-1-1)
+(swap c10 c8 pos-1-1 pos-2-1)
+(move pos-2-1 pos-1-1)
+(swap c8 c1 pos-1-1 pos-1-2)
+(swap c8 c6 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(swap c6 c4 pos-1-2 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(detect_match c1 c4 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c3 c9 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c17 c12 c6 blueberry pos-3-4 pos-2-4 pos-1-4)
+; cost = 29 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: add
+Search: eager_greedy([h])
+------------------------------------
+Generated 61 rules.
+[t=10.261605s, 38496 KB] Plan length: 32 step(s).
+[t=10.261605s, 38496 KB] Plan cost: 25
+[t=10.261605s, 38496 KB] Expanded 5527 state(s).
+[t=10.261605s, 38496 KB] Evaluated 20976 state(s).
+[t=10.261605s, 38496 KB] Generated 81720 state(s).
+[t=10.261605s, 38496 KB] Search time: 9.680475s
+Peak memory: 38496 KB
+Plan content:
+(move pos-2-2 pos-1-2)
+(swap c5 c10 pos-1-2 pos-2-2)
+(swap c5 c11 pos-2-2 pos-2-3)
+(move pos-2-3 pos-2-2)
+(move pos-2-2 pos-1-2)
+(swap c10 c4 pos-1-2 pos-1-1)
+(move pos-1-1 pos-1-2)
+(swap c4 c6 pos-1-2 pos-1-3)
+(move pos-1-3 pos-1-2)
+(swap c6 c10 pos-1-2 pos-1-1)
+(swap c6 c9 pos-1-1 pos-2-1)
+(move pos-2-1 pos-1-1)
+(move pos-1-1 pos-1-2)
+(swap c10 c1 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(move pos-1-2 pos-1-1)
+(swap c9 c6 pos-1-1 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c6 pos-2-1 pos-1-1)
+(swap c8 c1 pos-1-1 pos-1-2)
+(swap c8 c10 pos-1-2 pos-0-2)
+(move pos-0-2 pos-1-2)
+(swap c10 c4 pos-1-2 pos-1-3)
+(swap c10 c7 pos-1-3 pos-1-4)
+(detect_match c1 c4 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c12 c17 blueberry pos-1-4 pos-2-4 pos-3-4)
+(detect_match c18 c14 c6 blueberry pos-4-1 pos-3-1 pos-2-1)
+; cost = 25 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: ff
+Search: astar(h)
+------------------------------------
+Generated 61 rules.
+[t=1.177472s, 38496 KB] Plan length: 19 step(s).
+[t=1.177472s, 38496 KB] Plan cost: 12
+[t=1.177472s, 38496 KB] Expanded 115 state(s).
+[t=1.177472s, 38496 KB] Evaluated 682 state(s).
+[t=1.177472s, 38496 KB] Generated 1155 state(s).
+[t=1.177472s, 38496 KB] Expanded until last jump: 2 state(s).
+[t=1.177472s, 38496 KB] Evaluated until last jump: 16 state(s).
+[t=1.177472s, 38496 KB] Generated until last jump: 16 state(s).
+[t=1.177472s, 38496 KB] Search time: 0.501501s
+Peak memory: 38496 KB
+Plan content:
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c10 pos-2-1 pos-2-2)
+(swap c8 c5 pos-2-2 pos-1-2)
+(swap c8 c1 pos-1-2 pos-0-2)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(move pos-0-2 pos-0-3)
+(move pos-0-3 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(swap c6 c12 pos-1-4 pos-2-4)
+(move pos-2-4 pos-2-3)
+(swap c11 c5 pos-2-3 pos-2-2)
+(detect_match c4 c1 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c12 c6 c17 blueberry pos-1-4 pos-2-4 pos-3-4)
+; cost = 12 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: ff
+Search: lazy_greedy([h])
+------------------------------------
+Generated 61 rules.
+[t=1.462832s, 38496 KB] Plan length: 20 step(s).
+[t=1.462832s, 38496 KB] Plan cost: 13
+[t=1.462832s, 38496 KB] Expanded 1825 state(s).
+[t=1.462832s, 38496 KB] Evaluated 1826 state(s).
+[t=1.462832s, 38496 KB] Generated 24289 state(s).
+[t=1.462832s, 38496 KB] Search time: 0.835625s
+Peak memory: 38496 KB
+Plan content:
+(move pos-2-2 pos-1-2)
+(swap c5 c1 pos-1-2 pos-0-2)
+(detect_match c0 c5 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(move pos-0-2 pos-1-2)
+(swap c1 c10 pos-1-2 pos-2-2)
+(move pos-2-2 pos-1-2)
+(swap c10 c1 pos-1-2 pos-2-2)
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(move pos-2-0 pos-2-1)
+(swap c8 c10 pos-2-1 pos-2-2)
+(swap c8 c11 pos-2-2 pos-2-3)
+(move pos-2-3 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(detect_match c4 c1 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c9 c3 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c20 c16 c8 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c17 c12 c6 blueberry pos-3-4 pos-2-4 pos-1-4)
+; cost = 13 (general cost)
+
+====================================
+Problem: problem3.pddl
+Heuristic: ff
+Search: eager_greedy([h])
+------------------------------------
+Generated 61 rules.
+[t=3.158515s, 38496 KB] Plan length: 23 step(s).
+[t=3.158515s, 38496 KB] Plan cost: 16
+[t=3.158515s, 38496 KB] Expanded 2364 state(s).
+[t=3.158515s, 38496 KB] Evaluated 7303 state(s).
+[t=3.158515s, 38496 KB] Generated 32446 state(s).
+[t=3.158515s, 38496 KB] Search time: 2.573693s
+Peak memory: 38496 KB
+Plan content:
+(move pos-2-2 pos-2-1)
+(swap c9 c8 pos-2-1 pos-2-0)
+(swap c9 c3 pos-2-0 pos-1-0)
+(move pos-1-0 pos-1-1)
+(move pos-1-1 pos-1-2)
+(move pos-1-2 pos-2-2)
+(swap c10 c8 pos-2-2 pos-2-1)
+(move pos-2-1 pos-2-2)
+(swap c8 c5 pos-2-2 pos-1-2)
+(swap c8 c1 pos-1-2 pos-0-2)
+(detect_match c0 c8 c2 lemon pos-0-1 pos-0-2 pos-0-3)
+(move pos-0-2 pos-0-3)
+(move pos-0-3 pos-1-3)
+(swap c6 c7 pos-1-3 pos-1-4)
+(swap c6 c12 pos-1-4 pos-2-4)
+(move pos-2-4 pos-2-3)
+(swap c11 c5 pos-2-3 pos-2-2)
+(detect_match c4 c1 c7 watermelon pos-1-1 pos-1-2 pos-1-3)
+(detect_match c11 c15 c19 strawberry pos-2-2 pos-3-2 pos-4-2)
+(detect_match c13 c3 c9 orange pos-3-0 pos-2-0 pos-1-0)
+(detect_match c20 c16 c5 lemon pos-4-3 pos-3-3 pos-2-3)
+(detect_match c10 c14 c18 blueberry pos-2-1 pos-3-1 pos-4-1)
+(detect_match c12 c6 c17 blueberry pos-1-4 pos-2-4 pos-3-4)
+; cost = 16 (general cost)
+

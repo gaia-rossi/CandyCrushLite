@@ -43,7 +43,4 @@
 (:goal 
     (exists (?x ?y ?z - candy) (and (matched ?x ?y ?z) (not (= ?x ?y)) (not (= ?x ?z)) (not (= ?z ?y)))
 ))
-
-;un-comment the following line if metric is needed
-;(:metric minimize (???))
 )

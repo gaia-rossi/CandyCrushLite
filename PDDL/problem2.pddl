@@ -56,7 +56,4 @@
                                                 (not (= ?y1 ?x2)) (not (= ?y1 ?y2)) (not (= ?y1 ?z2))
                                                 (not (= ?z1 ?x2)) (not (= ?z1 ?y2)) (not (= ?z1 ?z2)))
 ))
-
-;un-comment the following line if metric is needed
-;(:metric minimize (???))
 )

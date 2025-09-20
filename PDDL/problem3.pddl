@@ -28,7 +28,7 @@
     (HAS-FLAVOR c0 lemon) (HAS-FLAVOR c1 watermelon) (HAS-FLAVOR c2 lemon)
     (HAS-FLAVOR c3 orange) (HAS-FLAVOR c4 watermelon) (HAS-FLAVOR c5 lemon) (HAS-FLAVOR c6 blueberry) (HAS-FLAVOR c7 watermelon) 
     (HAS-FLAVOR c8 lemon) (HAS-FLAVOR c9 orange) (HAS-FLAVOR c10 blueberry) (HAS-FLAVOR c11 strawberry) (HAS-FLAVOR c12 blueberry) 
-    (HAS-FLAVOR c13 blueberry) (HAS-FLAVOR c14 orange) (HAS-FLAVOR c15 lemon) (HAS-FLAVOR c16 blueberry) (HAS-FLAVOR c17 strawberry)
+    (HAS-FLAVOR c13 orange) (HAS-FLAVOR c14 blueberry) (HAS-FLAVOR c15 strawberry) (HAS-FLAVOR c16 lemon) (HAS-FLAVOR c17 blueberry)
     (HAS-FLAVOR c18 blueberry) (HAS-FLAVOR c19 strawberry) (HAS-FLAVOR c20 lemon)
     ;horizontal neighbours  
     (H-NEIGHBOR pos-0-1 pos-0-2) (H-NEIGHBOR pos-0-2 pos-0-3) 

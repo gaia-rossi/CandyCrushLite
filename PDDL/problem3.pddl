@@ -58,8 +58,8 @@
 
 (:goal (forall (?p - position ?c - candy)
                 (not (candy-at ?c ?p))
-            )
         )
+)
 
 (:metric minimize (total-cost)) ; maximize matches implicitly
 )

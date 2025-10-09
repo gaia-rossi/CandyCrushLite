@@ -131,9 +131,9 @@ legality_task :-
 projection_task :-
 	format("Write sequence of actions:\n"),
 	read(SEQ), nl,
-	format("Write the fluent you want to evaluate:\n"),
-	read(FLU), nl,
-	eval(FLU, SEQ, true).
+	format("Write the condition you want to evaluate:\n"),
+	read(COND), nl,
+	eval(COND, SEQ, true).
 	
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % EOF
